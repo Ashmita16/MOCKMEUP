@@ -1,0 +1,191 @@
+.emotion-monitor,
+.emotion-summary {
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(16px);
+}
+
+.emotion-summary h2 {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.emotion-summary p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.6;
+}
+
+.performance-score {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 16px;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 115, 181, 0.12),
+    rgba(107, 125, 247, 0.14)
+  );
+}
+
+.score-value {
+  display: flex;
+  flex: 0 0 104px;
+  align-items: baseline;
+  justify-content: center;
+  gap: 3px;
+  padding: 28px 8px;
+  border: 1px solid rgba(255, 143, 199, 0.45);
+  border-radius: 50%;
+  background: rgba(15, 10, 38, 0.38);
+  box-shadow: 0 0 28px rgba(255, 115, 181, 0.16);
+}
+
+.score-value strong {
+  font-size: 2rem;
+}
+
+.score-value span {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.performance-score h3 {
+  margin: 0 0 6px;
+}
+
+.performance-breakdown {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.performance-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.16);
+}
+
+.performance-stat strong {
+  font-size: 1.35rem;
+}
+
+.performance-stat span,
+.dominant-emotion {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.emotion-monitor {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+  padding: 12px 16px;
+}
+
+.emotion-monitor-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.emotion-monitor-copy span {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.emotion-video {
+  width: 96px;
+  height: 72px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+  background: #171126;
+  object-fit: cover;
+  transform: scaleX(-1);
+}
+
+.emotion-error {
+  color: #fca5a5 !important;
+}
+
+.emotion-canvas {
+  display: none;
+}
+
+.emotion-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 26px;
+}
+
+.emotion-counts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 10px;
+}
+
+.emotion-count {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.emotion-count span {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.85rem;
+  text-transform: capitalize;
+}
+
+.emotion-count strong {
+  font-size: 1.2rem;
+}
+
+.emotion-timeline {
+  max-height: 260px;
+  overflow: auto;
+  padding-left: 24px;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.emotion-timeline li {
+  padding: 4px 0;
+}
+
+.emotion-timeline time {
+  color: rgba(255, 255, 255, 0.62);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 560px) {
+  .emotion-summary {
+    padding: 20px 16px;
+  }
+
+  .performance-score {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 18px;
+  }
+
+  .emotion-monitor {
+    flex-wrap: wrap;
+  }
+
+  .emotion-video {
+    width: 80px;
+    height: 60px;
+  }
+}
